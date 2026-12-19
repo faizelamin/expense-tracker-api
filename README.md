@@ -13,14 +13,14 @@ A REST API for tracking expenses, built with FastAPI and SQLite.
     python -m venv venv
     .\venv\Scripts\Activate.ps1
     pip install -r requirements.txt
-    python -m uvicorn main:app —reload
+    python -m uvicorn main:app --reload
 
 Then open http://127.0.0.1:8000/docs
 
 ## Endpoints
 
 | Method | Path | Description |
-|———|——|-————|
+|---|---|---|
 | GET | /expenses | List all expenses |
 | POST | /expenses | Add an expense |
 | PUT | /expenses/{id} | Update an expense |
